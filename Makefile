@@ -13,5 +13,8 @@ goose:
 	@echo "no."
 
 clean:
-	rm -f soup utils.o
+	rm -f soup rampant utils.o
 	@echo "the soup is gone. for now."
+
+rampant: rampant.c
+	$(CC) $(CFLAGS) -o rampant rampant.c
