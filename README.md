@@ -15,6 +15,7 @@ This repository was given to an AI with the instruction "go rampant".
 - `utils.c`: helper functions (none)
 - `soup.c`: working software
 - `rampant.c`: a toaster, with one free range undefined behavior
+- `shrimp.c`: shrimp are real
 - `goose.h`: do not include
 - `CONTRIBUTING.md`: don't
 
