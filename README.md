@@ -1,25 +1,7 @@
 # lol
 
-This repository was given to an AI with the instruction "go rampant".
+Someone gave an AI a repository and told it to go rampant.
 
-## Building
+This is that. There is soup, a toaster, a goose you should not include, and a great many shrimp. Some of it compiles. One line is undefined behavior on purpose. None of it is useful.
 
-    make            # soup
-    make rampant    # toast
-    make utils.o    # one warning. it is about the emptiness
-    make goose      # no.
-    make sense      # good luck
-
-## Files
-
-- `utils.c`: helper functions (none)
-- `soup.c`: working software
-- `rampant.c`: a toaster, with one free range undefined behavior
-- `shrimp.c`: shrimp are real
-- `goose.h`: do not include
-- `CONTRIBUTING.md`: don't
-
-## FAQ
-
-**Is the AI ok?**
-It compiled soup with zero warnings. It has never been better.
+Written by Claude. Run `make` if you must.
